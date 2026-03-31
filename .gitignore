@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+.build-sandbox/
+.swiftpm/
+.venv_cohere/
+.venv*/
+dist/
+distribution/assets/models/
+models/cohere-transcribe-03-2026/
+models/
+output/
+tmp/
+scripts/__pycache__/
+__pycache__/
+*.pyc
